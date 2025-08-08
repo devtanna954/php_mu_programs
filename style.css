@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(247, 190, 85);
+}
+.name{
+    
+    margin:20%;
+   
+    text-align: center;
+    background-color: aliceblue;
+     color: rebeccapurple;
+}
